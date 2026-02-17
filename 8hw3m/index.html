@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Minnion</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;   
+      align-items: center;       
+      background: #cdcdcd;
+      font-family: Arial, sans-serif;
+    }
+
+    .minnion {
+      width: 300px;
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgb(67, 116, 0);
+    }
+
+    #input {
+      width: 65%;
+      padding: 8px;
+    }
+
+    #add {
+      padding: 8px 12px;
+      cursor: pointer;
+      background-color: #03820c;
+ 
+    }
+
+   
+    ul {
+      margin-top: 20px;  
+      padding: 0;
+    }
+
+    li {
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    button {
+      margin-left: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="minnion">
+    <input type="text" id="input">
+    <button id="add">add</button>
+
+    <ul id="list"></ul>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
